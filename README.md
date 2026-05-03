@@ -1,15 +1,16 @@
-# Talent-BridgeX - AI-Powered Learning and Opportunity Platform
+# Talent-BridgeX
 
-Talent-BridgeX is a Next.js App Router project focused on student skill growth, personalized learning, and opportunity matching.
+Talent-BridgeX is a Next.js platform for student learning, profile growth, and AI-assisted opportunity discovery. It combines skill assessment, guided learning, community activity, and role-based dummy authentication in a single App Router project.
 
-## Tech Stack
+## Stack
 
 - Next.js 16
 - React 19
 - Lucide React
-- Vanilla CSS modules
+- CSS Modules
+- Local persistence with `localStorage` for demo flows
 
-## Run Locally
+## Local Setup
 
 ```bash
 npm install
@@ -18,29 +19,33 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-## Dummy Login Credentials
+For a production check:
 
-- Student:
-  - Email: `student@talentbridgex.dev`
-  - Password: `student123`
-- Admin:
-  - Email: `admin@talentbridgex.dev`
-  - Password: `admin123`
+```bash
+npm run build
+```
 
-You can also autofill these directly from the login page.
+## Demo Accounts
 
-## Completed Scope
+Use either the autofill buttons on the login page or these credentials directly:
 
-- Error fixes and runtime hardening
-- Dummy credential authentication
-- Global logout support (navbar + dashboard CTA)
-- Phase 7 to Phase 12 feature completion:
-  - Community interactions (create post, like, join group)
-  - Assistant persistence and reset
-  - Learning progress persistence
-  - Opportunity apply-state persistence
-  - Profile edit persistence
-  - Admin approve/reject workflow + search
-- Phase 14 and Phase 15 completion:
-  - Quality pass for route/runtime stability
-  - Documentation and verification updates
+- Student account: `student@talentbridgex.dev` / `student123`
+- Admin account: `admin@talentbridgex.dev` / `admin123`
+
+## Main Features
+
+- Dummy login and logout with session-aware navigation
+- Protected routes with admin-role handling
+- AI skill assessment with saved results
+- Learning module listing, detail pages, and persisted progress
+- Opportunity browsing with saved application state
+- Community posts, likes, and study-group joins with persistence
+- AI career assistant with persistent conversation history
+- Editable profile experience with saved headline and bio
+- Admin dashboard with searchable listing approval workflow
+
+## Project Notes
+
+- Demo state is stored in the browser, so refreshing keeps progress on the same device/browser.
+- The app is designed for local/demo usage and does not yet use a real backend or external auth provider.
+- The current implementation includes the requested phase completion work for phases 7 through 12, plus phases 14 and 15.
