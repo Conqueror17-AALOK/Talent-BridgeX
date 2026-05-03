@@ -1,0 +1,222 @@
+.page {
+    padding: calc(72px + var(--space-8)) var(--space-6) var(--space-8);
+    max-width: 1280px;
+    margin: 0 auto;
+    min-height: 100vh;
+}
+
+.header {
+    margin-bottom: var(--space-8);
+}
+
+.title {
+    font-size: var(--fs-3xl);
+    font-weight: 800;
+    margin-bottom: var(--space-2);
+}
+
+.subtitle {
+    color: var(--text-secondary);
+    font-size: var(--fs-base);
+}
+
+/* Continue Learning */
+.continueSection {
+    margin-bottom: var(--space-8);
+}
+
+.sectionTitle {
+    font-size: var(--fs-lg);
+    font-weight: 700;
+    margin-bottom: var(--space-4);
+}
+
+.continueGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+}
+
+.continueCard {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding: var(--space-5) !important;
+    text-decoration: none;
+    color: var(--text-primary);
+    min-height: 140px;
+}
+
+.continueTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.continueProgress {
+    font-size: var(--fs-sm);
+    font-weight: 700;
+    color: var(--accent-teal-light);
+}
+
+.continueTitle {
+    font-size: var(--fs-base);
+    font-weight: 700;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    margin-bottom: var(--space-8);
+}
+
+.searchWrap {
+    position: relative;
+    max-width: 400px;
+}
+
+.searchIcon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-tertiary);
+}
+
+.searchInput {
+    padding-left: 44px !important;
+}
+
+.filterTabs {
+    display: flex;
+    gap: var(--space-2);
+    flex-wrap: wrap;
+}
+
+.filterTab {
+    padding: var(--space-2) var(--space-4);
+    background: var(--bg-glass);
+    border: 1px solid var(--border-primary);
+    border-radius: var(--radius-full);
+    color: var(--text-secondary);
+    font-size: var(--fs-sm);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.filterTab:hover {
+    border-color: var(--border-secondary);
+    color: var(--text-primary);
+}
+
+.filterTabActive {
+    background: rgba(124, 58, 237, 0.15) !important;
+    border-color: var(--accent-purple) !important;
+    color: var(--accent-purple-light) !important;
+}
+
+/* Module Grid */
+.modulesGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-6);
+}
+
+.moduleCard {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    text-decoration: none;
+    color: var(--text-primary);
+}
+
+.moduleHeader {
+    display: flex;
+    gap: var(--space-2);
+}
+
+.moduleTitle {
+    font-size: var(--fs-lg);
+    font-weight: 700;
+}
+
+.moduleDesc {
+    font-size: var(--fs-sm);
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.moduleTags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.moduleMeta {
+    display: flex;
+    gap: var(--space-4);
+    font-size: var(--fs-xs);
+    color: var(--text-tertiary);
+}
+
+.moduleMeta span {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+}
+
+.moduleProgress {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.moduleProgressText {
+    font-size: var(--fs-xs);
+    color: var(--text-secondary);
+    white-space: nowrap;
+}
+
+.moduleFooter {
+    display: flex;
+    justify-content: space-between;
+    font-size: var(--fs-xs);
+    color: var(--text-tertiary);
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--border-primary);
+}
+
+.moduleEnrolled,
+.moduleInstructor {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+}
+
+.empty {
+    text-align: center;
+    padding: var(--space-16);
+    color: var(--text-tertiary);
+}
+
+@media (max-width: 900px) {
+    .modulesGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .continueGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .modulesGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .continueGrid {
+        grid-template-columns: 1fr;
+    }
+}
